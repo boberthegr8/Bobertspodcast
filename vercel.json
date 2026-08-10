@@ -1,5 +1,16 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/generate-script.js": { "maxDuration": 300 },
+    "api/generate-audio-*.js": { "maxDuration": 300 }
+  },
   "crons": [
-    { "path": "/api/generate-script", "schedule": "0 9 * * *" }
+    { "path": "/api/generate-script", "schedule": "0 8 * * *" },
+    { "path": "/api/generate-audio-1", "schedule": "0 9 * * *" },
+    { "path": "/api/generate-audio-2", "schedule": "0 9 * * *" },
+    { "path": "/api/generate-audio-3", "schedule": "0 9 * * *" },
+    { "path": "/api/generate-audio-4", "schedule": "0 9 * * *" },
+    { "path": "/api/generate-audio-5", "schedule": "0 9 * * *" },
+    { "path": "/api/generate-audio-6", "schedule": "0 9 * * *" }
   ]
 }
