@@ -1,9 +1,8 @@
 {
   "name": "bobertspodcast",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "dependencies": {
-    "@breezystack/lamejs": "^1.2.7",
     "@vercel/blob": "^2.3.0"
   }
 }
