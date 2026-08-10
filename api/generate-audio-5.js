@@ -1,0 +1,1 @@
+const { generateAudioPart } = require('../lib/podcast'); module.exports = async (req,res) => { try { res.status(200).json({success:true,...await generateAudioPart(4)}); } catch(e) { res.status(500).json({error:e.message}); } };
